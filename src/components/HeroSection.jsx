@@ -1,6 +1,6 @@
 import ButtonLink from "./ButtonLink";
 import Container from "./Container";
-import profilePlaceholder from "../assets/profile-placeholder.svg";
+import profilePlaceholder from "../assests/profile-placeholder.svg";
 
 function HeroSection({ portfolio }) {
   return (
